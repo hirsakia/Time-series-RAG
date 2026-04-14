@@ -64,18 +64,18 @@ cd <your-repo-name>
 python3 -m venv .venv
 source .venv/bin/activate  # On Windows: .venv\Scripts\activate
 ```
-**2. Install dependencies:
+**2. Install dependencies:**
 ```
 bash
 pip install numpy pandas scipy scikit-learn langchain-ollama langchain-core jupyter
 ```
-**3. Install and run Ollama:
+**3. Install and run Ollama:**
 Download Ollama from ollama.com. Once installed, pull the required local model:
 ```
 bash
 ollama pull llama3.2
 ```
-4. Run the code:
+**4. Run the code:**
 To run the base pipeline script:
 ```
 bash
